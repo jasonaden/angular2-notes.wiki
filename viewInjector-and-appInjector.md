@@ -1,5 +1,7 @@
 The `@Component` annotation can define a `viewInjector[]` and an `appInjector[]`. At my current understanding, it seems that `viewInjector` is a list of things you want to inject into the constructor for the current component. Really it's like $inject property in a way. It allows you to specify the exact things you want to inject into this class.
 
+Good general article on DI in A2: [Dependency Injection in Angular2](http://blog.thoughtram.io/angular/2015/05/18/dependency-injection-in-angular-2.html) by Pascal Precht
+
 ## View Injector
 
 Something like this:
