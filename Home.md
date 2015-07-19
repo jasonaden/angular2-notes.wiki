@@ -5,6 +5,7 @@ This wiki basically stores collections of notes about Angular2, TypeScript, Java
 ### Angular2
 
 * [[Decorators and Annotations]]
+* [[viewInjector and appInjector]]
 * [[@EventEmitter]]
 * [[Directives-and-Components]]
 * [[View-Decorator]]
